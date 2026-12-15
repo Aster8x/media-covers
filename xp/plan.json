@@ -2,10 +2,10 @@
  "trending/popular": {
   "t": "POPULAR",
   "b": [
-   "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-   "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-   "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-   "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+   "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+   "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
   ]
  },
  "trending/trakt-trending": {
@@ -47,28 +47,28 @@
  "trending/most-popular-top-20": {
   "t": "MOST POPULAR (TOP 20)",
   "b": [
-   "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-   "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-   "/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-   "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg"
+   "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+   "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+   "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+   "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg"
   ]
  },
  "new-latest/airing-today": {
   "t": "AIRING TODAY",
   "b": [
    "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-   "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-   "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-   "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg"
+   "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+   "/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+   "/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg"
   ]
  },
  "new-latest/latest-releases": {
   "t": "LATEST RELEASES",
   "b": [
-   "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-   "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-   "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
+   "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+   "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
   ]
  },
  "new-latest/blu-ray-releases": {
@@ -83,10 +83,10 @@
  "new-latest/airing-shows": {
   "t": "AIRING SHOWS",
   "b": [
-   "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
    "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
    "/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
-   "/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
+   "/pNdUVPm6RwvG9Ycd2cuYpLbM7lk.jpg",
+   "/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg"
   ]
  },
  "new-latest/nyt-best-of-2025": {
@@ -875,28 +875,28 @@
  "trending/for-you-top-100-today": {
   "t": "FOR YOU (TOP 100 TODAY)",
   "b": [
-   "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-   "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
+   "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
   ]
  },
  "trending/trending": {
   "t": "TRENDING",
   "b": [
-   "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-   "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-   "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+   "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
   ]
  },
  "new-latest/digital-releases": {
   "t": "DIGITAL RELEASES",
   "b": [
-   "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-   "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-   "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
+   "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+   "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+   "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg"
   ]
  },
  "genres/action": {
@@ -920,10 +920,10 @@
  "new-latest/on-the-air": {
   "t": "ON THE AIR",
   "b": [
-   "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
    "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-   "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-   "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg"
+   "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+   "/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg"
   ]
  },
  "studios/adult-swim": {
